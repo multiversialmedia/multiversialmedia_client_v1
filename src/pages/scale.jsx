@@ -27,7 +27,8 @@ const Scale = () => {
         e.preventDefault();
         setStatus('SUBMITTING');
 
-        const response = await fetch("https://formspree.io/f/your-form-id", {
+        // Change line 30 to this:
+        const response = await fetch(`https://formspree.io/f/${import.meta.env.VITE_FORMSPREE}`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({

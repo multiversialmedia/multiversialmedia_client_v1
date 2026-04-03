@@ -5,7 +5,7 @@ const Portfolio = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [email, setEmail] = useState('');
   const [company, setCompany] = useState('');
-  const [message, setMessage] = useState(''); // New Message State
+  const [message, setMessage] = useState('');
 
   const [state, setState] = useState({
     submitting: false,
@@ -25,7 +25,7 @@ const Portfolio = () => {
     setState({ ...state, submitting: true });
 
     // Replace 'your-form-id' with your actual Formspree ID
-    const response = await fetch("https://formspree.io/f/maqlpdbv", {
+    const response = await fetch(`https://formspree.io/f/${import.meta.env.VITE_FORMSPREE}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ email, company, message }),

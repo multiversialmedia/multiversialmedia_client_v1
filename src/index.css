@@ -10,19 +10,22 @@
   mask-image: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0));
 }
 
-/* Disable text selection globally */
 html, body {
-  -webkit-user-select: none; /* Safari */
-  -ms-user-select: none;     /* IE 10 and InfoPath */
-  user-select: none;         /* Standard syntax */
-  
-  /* Optional: Ensure the cursor remains a default pointer 
-     instead of the text 'I-beam' cursor over text */
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  background-color: #0A0A0A;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
   cursor: default;
 }
+#root {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
 
-/* Optional: If you have specific elements like Input fields or Textareas 
-   where users SHOULD be able to type, re-enable selection for them */
 input, textarea {
   -webkit-user-select: text;
   -ms-user-select: text;

@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* You can put your custom grid-floor here afterward */
+.grid-floor {
+  background-image: 
+    linear-gradient(to right, rgba(197, 163, 103, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(197, 163, 103, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+  transform: rotateX(60deg);
+  mask-image: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0));
+}
+
+/* Disable text selection globally */
+html, body {
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none;     /* IE 10 and InfoPath */
+  user-select: none;         /* Standard syntax */
+  
+  /* Optional: Ensure the cursor remains a default pointer 
+     instead of the text 'I-beam' cursor over text */
+  cursor: default;
+}
+
+/* Optional: If you have specific elements like Input fields or Textareas 
+   where users SHOULD be able to type, re-enable selection for them */
+input, textarea {
+  -webkit-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+  cursor: text;
+}
